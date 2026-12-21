@@ -14,6 +14,11 @@
 
 Tu streames sur plusieurs plateformes à la fois ? **ChatFusion** réunit tes chats Twitch, TikTok et YouTube dans un seul flux chronologique, en temps réel. Fini les trois onglets ouverts : tes spectateurs se voient entre eux, et toi tu ne rates plus aucun message.
 
+<p align="center">
+  <a href="https://chatfusion.fr"><img src="https://raw.githubusercontent.com/chatfusion-fr/.github/main/profile/assets/chat-unifie.png" alt="Aperçu de ChatFusion : des messages Twitch, TikTok et YouTube dans un seul flux, avec des filtres par plateforme" width="100%"></a><br>
+  <sub>Aperçu du flux unifié, avec des messages d'exemple.</sub>
+</p>
+
 ## Fonctionnalités
 
 | | |
